@@ -1,0 +1,35 @@
+{
+  "name": "walrus-dapp-kit",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Framework-agnostic reactive hooks for Walrus decentralized blob storage on Sui",
+  "author": "Danny",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dannydevs/walrus-dapp-kit"
+  },
+  "keywords": [
+    "walrus",
+    "sui",
+    "blockchain",
+    "decentralized-storage",
+    "nanostores",
+    "react",
+    "vue"
+  ],
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r --parallel dev",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint",
+    "clean": "pnpm -r exec rm -rf dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}

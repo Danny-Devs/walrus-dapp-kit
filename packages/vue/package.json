@@ -1,0 +1,29 @@
+{
+  "name": "@walrus-dapp-kit/vue",
+  "version": "0.0.1",
+  "description": "Vue 3 composables for Walrus DappKit",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@walrus-dapp-kit/core": "workspace:*",
+    "@nanostores/vue": "^0.10.0"
+  },
+  "peerDependencies": {
+    "vue": ">=3.3.0"
+  },
+  "devDependencies": {
+    "vue": "^3.4.0",
+    "typescript": "^5.3.0"
+  }
+}

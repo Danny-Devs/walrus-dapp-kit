@@ -1,0 +1,32 @@
+{
+  "name": "@walrus-dapp-kit/core",
+  "version": "0.0.1",
+  "description": "Framework-agnostic core for Walrus DappKit",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@mysten/sui": "^1.45.0",
+    "@mysten/walrus": "^0.9.0",
+    "nanostores": "^0.10.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  },
+  "peerDependencies": {
+    "@mysten/sui": ">=1.0.0",
+    "@mysten/walrus": ">=0.9.0"
+  }
+}
